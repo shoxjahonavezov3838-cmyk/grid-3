@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  animation: bodyColor 10s infinite;
+}
+
+@keyframes bodyColor {
+  0% { background: #3498db; }   /* ko‘k */
+  33% { background: #e74c3c; }  /* qizil */
+  66% { background: #2ecc71; }  /* yashil */
+  100% { background: #3498db; } /* yana ko‘k */
+}
+
+
+
+
+
+.ota{
+    border: 5px solid;
+    height: 2000px;
+
+    display: grid;
+    grid-template-columns: 100px 100px 100px 100px;
+    grid-template-rows: 100px 100px 100px 100px;
+}
+
+.kataklar{
+    border: 1px solid;
+}
+
+/* 
+bu darsimizda grid ning responsive bo'lmagan holati ya'ni
+ustunlar va qatorlarga aniq bir o'lcham berib foydalanish
+tushuntirilgan
+*/
